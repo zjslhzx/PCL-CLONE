@@ -1,0 +1,84 @@
+[19:41:50.422] <主线程> [Start] 程序版本：正式版 2.12.7.3 (398)
+[19:41:50.425] <主线程> [Start] 识别码：49C0-0A1A-87AE-6CB8
+[19:41:50.425] <主线程> [Start] 程序路径：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\Plain Craft Launcher 2.exe
+[19:41:50.425] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[19:41:50.425] <主线程> [Start] 管理员权限：False
+[19:41:50.425] <主线程> [Start] 第一阶段加载用时：69 ms
+[19:41:50.578] <主线程> [Start] 版本号从 413 降低到 398
+[19:41:50.582] <主线程> [Start] 全新的 PCL，使用新的版本隔离默认值
+[19:41:50.593] <主线程> [UI] 刷新主题：0
+[19:41:50.624] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[19:41:50.625] <主线程> [Start] 第二阶段加载用时：193 ms
+[19:41:50.628] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[19:41:50.781] <主线程> [FormMain] 从设置更新背景图片与标题栏样式
+[19:41:50.822] <主线程> [System] 窗口已置顶，位置：(403.333333333333, 234.666666666667), 900 x 550
+[19:41:50.825] <Animation> [Animation] 动画线程开始
+[19:41:50.825] <主线程> [Start] 第三阶段加载用时：46 ms
+[19:41:50.830] <Version Check> [Minecraft] 当前选择的 Minecraft 文件夹：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\.minecraft\
+[19:41:50.831] <Version Check> [Launch] 当前选择的 Minecraft 版本无效：null
+[19:41:50.836] <Version Check> [Loader] 加载器 Minecraft Instance List 状态改变：Loading
+[19:41:50.847] <L/Minecraft Instance List> [Launch] 当前选择的 Minecraft 版本：无
+[19:41:50.847] <L/Minecraft Instance List> [Minecraft] 未找到可用 Minecraft 版本
+[19:41:50.847] <L/Minecraft Instance List> [Loader] 加载器 Minecraft Instance List 状态改变：Finished
+[19:41:50.851] <Version Check> [Launch] 无可用 Minecraft 版本
+[19:41:50.876] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[19:41:50.879] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[19:41:50.889] <初始化> [Java] 缓存中有 3 个可用的 Java：
+[19:41:50.890] <初始化> [Java]  - JRE 8 (8.0.51)：C:\Users\************\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[19:41:50.891] <初始化> [Java]  - JDK 21 (21.0.7)：C:\Users\************\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[19:41:50.891] <初始化> [Java]  - JDK 25 (25.0.1)：C:\Users\************\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+[19:41:50.950] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[19:41:50.950] <主线程> [Minecraft] 启动按钮：无 Minecraft 版本，要求下载
+[19:41:50.953] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[19:41:50.954] <L/登录> [Launch] 登录加载已开始
+[19:41:50.954] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[19:41:50.955] <L/Loader Login Legacy> [Launch] 登录方式：离线（zjslhzx）
+[19:41:50.956] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[19:41:50.958] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[19:41:50.960] <主线程> [Animation] 两个动画帧间隔 124 ms
+[19:41:50.976] <L/登录> [Launch] 登录加载已结束
+[19:41:50.976] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[19:41:51.007] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[19:41:51.009] <初始化> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[19:41:51.009] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[19:41:51.010] <Telemetry> [System] 匿名数据上报：启动
+[19:41:51.011] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[19:41:51.012] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[19:41:51.025] <L/PCL 配置更新> [Server] 已读取本地缓存的配置：38
+[19:41:51.025] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[19:41:51.232] <L/PCL 配置更新> [Server] 本地公告编号：230，服务器公告：230|414|413|6|38，无需更新
+[19:41:51.234] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[19:41:51.549] <主线程> [System] DPI：144，系统版本：Microsoft Windows NT 10.0.26200.0，PCL 位置：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\Plain Craft Launcher 2.exe
+[19:41:51.563] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：553ms，可优先使用官方源
+[19:41:51.566] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[19:41:51.882] <主线程> [Control] 按下单选按钮：下载
+[19:41:51.926] <主线程> [Loader] 加载器 DlClientList Main 状态改变：Loading
+[19:41:51.931] <主线程> [Control] 切换主要页面：Download, -1
+[19:41:51.931] <L/DlClientList Main> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[19:41:51.932] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[19:41:51.961] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[19:41:52.022] <主线程> [Loader] 加载器 DlOptiFineList Main 状态改变：Loading
+[19:41:52.023] <主线程> [Loader] 加载器 DlLiteLoaderList Main 状态改变：Loading
+[19:41:52.025] <主线程> [Loader] 加载器 DlFabricList Main 状态改变：Loading
+[19:41:52.026] <主线程> [Loader] 加载器 DlNeoForgeList Main 状态改变：Loading
+[19:41:52.026] <L/DlOptiFineList Main> [Loader] 加载器 DlOptiFineList Official 状态改变：Loading
+[19:41:52.028] <L/DlLiteLoaderList Main> [Loader] 加载器 DlLiteLoaderList Official 状态改变：Loading
+[19:41:52.029] <L/DlOptiFineList Official> [Net] 发起网络请求（GET，https://optifine.net/downloads），最大超时 10000
+[19:41:52.029] <L/DlFabricList Main> [Loader] 加载器 DlFabricList Official 状态改变：Loading
+[19:41:52.029] <L/DlLiteLoaderList Official> [Net] 发起网络请求（GET，https://dl.liteloader.com/versions/versions.json），最大超时 10000
+[19:41:52.029] <L/DlFabricList Official> [Net] 发起网络请求（GET，https://meta.fabricmc.net/v2/versions），最大超时 10000
+[19:41:52.030] <L/DlNeoForgeList Main> [Loader] 加载器 DlNeoForgeList Official 状态改变：Loading
+[19:41:52.030] <L/DlNeoForgeList Official> [Net] 发起网络请求（GET，https://maven.neoforged.net/api/maven/versions/releases/net/neoforged/neoforge），最大超时 10000
+[19:41:52.031] <L/DlClientList Main> [Loader] 加载器 DlClientList Main 状态改变：Finished
+[19:41:52.034] <ForgeRecommendedRefresh> [Download] 刷新 Forge 推荐版本缓存开始
+[19:41:52.034] <ForgeRecommendedRefresh> [Net] 发起网络请求（GET，https://bmclapi2.bangbang93.com/forge/promos），最大超时 10000
+[19:41:53.613] <ForgeRecommendedRefresh> [Download] 刷新 Forge 推荐版本缓存成功
+[19:41:53.881] <L/DlOptiFineList Official> [Loader] 加载器 DlOptiFineList Official 状态改变：Finished
+[19:41:53.891] <L/DlOptiFineList Main> [Loader] 加载器 DlOptiFineList Main 状态改变：Finished
+[19:41:55.537] <主线程> [Control] 展开卡片：正式版
+[19:41:55.901] <主线程> [Control] 折叠卡片：正式版
+[19:41:56.938] <L/DlLiteLoaderList Official> [Loader] 加载器 DlLiteLoaderList Official 状态改变：Finished
+[19:41:56.945] <L/DlLiteLoaderList Main> [Loader] 加载器 DlLiteLoaderList Main 状态改变：Finished
+[19:41:56.984] <主线程> [Control] 按下图标按钮：BtnTitleClose
+[19:41:56.985] <主线程> [System] 收到关闭指令
+[19:41:57.211] <主线程> [System] 程序已退出，返回值：Success

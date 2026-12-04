@@ -1,0 +1,71 @@
+[19:29:46.655] <主线程> [Start] 程序版本：正式版 2.12.7.3 (398)
+[19:29:46.657] <主线程> [Start] 识别码：49C0-0A1A-87AE-6CB8
+[19:29:46.657] <主线程> [Start] 程序路径：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\Plain Craft Launcher 2.exe
+[19:29:46.657] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[19:29:46.658] <主线程> [Start] 管理员权限：False
+[19:29:46.659] <主线程> [Start] 第一阶段加载用时：94 ms
+[19:29:46.796] <主线程> [Start] 全新的 PCL，使用新的版本隔离默认值
+[19:29:46.809] <主线程> [UI] 刷新主题：0
+[19:29:46.847] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[19:29:46.847] <主线程> [Start] 第二阶段加载用时：181 ms
+[19:29:46.853] <L/Minecraft Folder List> [Minecraft] 已创建 launcher_profiles.json：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\.minecraft\
+[19:29:46.853] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[19:29:47.015] <主线程> [FormMain] 从设置更新背景图片与标题栏样式
+[19:29:47.053] <主线程> [System] 窗口已置顶，位置：(403.333333333333, 234.666666666667), 900 x 550
+[19:29:47.054] <主线程> [Start] 第三阶段加载用时：43 ms
+[19:29:47.054] <Animation> [Animation] 动画线程开始
+[19:29:47.061] <Version Check> [Launch] 没有已储存的 Minecraft 文件夹
+[19:29:47.061] <Version Check> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[19:29:47.062] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[19:29:47.087] <Version Check> [Minecraft] 当前选择的 Minecraft 文件夹：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\.minecraft\
+[19:29:47.087] <Version Check> [Launch] 当前选择的 Minecraft 版本无效：null
+[19:29:47.094] <Version Check> [Loader] 加载器 Minecraft Instance List 状态改变：Loading
+[19:29:47.102] <L/Minecraft Instance List> [Launch] 当前选择的 Minecraft 版本：无
+[19:29:47.102] <L/Minecraft Instance List> [Minecraft] 未找到可用 Minecraft 版本
+[19:29:47.102] <L/Minecraft Instance List> [Loader] 加载器 Minecraft Instance List 状态改变：Finished
+[19:29:47.115] <Version Check> [Launch] 无可用 Minecraft 版本
+[19:29:47.115] <初始化> [Java] 缓存中有 3 个可用的 Java：
+[19:29:47.116] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[19:29:47.115] <初始化> [Java]  - JRE 8 (8.0.51)：C:\Users\************\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[19:29:47.116] <初始化> [Java]  - JDK 21 (21.0.7)：C:\Users\************\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[19:29:47.116] <初始化> [Java]  - JDK 25 (25.0.1)：C:\Users\************\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+[19:29:47.119] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[19:29:47.156] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[19:29:47.156] <主线程> [Minecraft] 启动按钮：无 Minecraft 版本，要求下载
+[19:29:47.159] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[19:29:47.160] <L/登录> [Launch] 登录加载已开始
+[19:29:47.161] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[19:29:47.162] <L/Loader Login Legacy> [Launch] 登录方式：离线（zjslhzx）
+[19:29:47.162] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[19:29:47.165] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[19:29:47.177] <L/登录> [Launch] 登录加载已结束
+[19:29:47.177] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[19:29:47.224] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[19:29:47.226] <初始化> [Loader] 加载器 PCL 配置更新 状态改变：Loading
+[19:29:47.226] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[19:29:47.226] <Telemetry> [System] 匿名数据上报：启动
+[19:29:47.226] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[19:29:47.229] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[19:29:47.233] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[19:29:47.362] <L/PCL 配置更新> [Server] 本地公告编号：214，服务器公告：218|403|404|5|36，需更新
+[19:29:47.362] <L/PCL 配置更新> [Server] 本地配置版本号：0，服务器配置版本号：36，需要更新
+[19:29:47.362] <L/PCL 配置更新> [Net] 通过网络请求直接下载小文件：https://pcl2-server-1253424809.file.myqcloud.com/ServerConfig.json{CDN} → C:\Users\************\AppData\Local\Temp\PCL\Cache\ServerConfig.json
+[19:29:47.389] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/minecraft/download.json{CDN}），最大超时 10000
+[19:29:47.416] <L/PCL 配置更新> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.json{CDN}），最大超时 10000
+[19:29:47.432] <L/PCL 配置更新> [Server] 重要等级 0，更新公告 True
+[19:29:47.438] <L/PCL 配置更新> [Loader] 加载器 启动器更新 状态改变：Loading
+[19:29:47.439] <L/PCL 配置更新> [Loader] 加载器 获取更新信息 状态改变：Loading
+[19:29:47.439] <L/PCL 配置更新> [Server] 重要等级 1，更新公告 True
+[19:29:47.439] <L/PCL 配置更新> [Loader] 加载器 PCL 配置更新 状态改变：Finished
+[19:29:47.502] <L/获取更新信息> [System] 更新开始，静默：True，扩展名：.patch，下载目标：C:\Users\************\AppData\Local\Temp\PCL\TaskTemp\81-421440\2.12.7.3.50.patch，URL：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.12.7.3 be51f8b75323affbcd0019bdc338e860.patch，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release 2.12.7.3 be51f8b75323affbcd0019bdc338e860.patch{CDN}
+[19:29:47.502] <L/获取更新信息> [Loader] 加载器 获取更新信息 状态改变：Finished
+[19:29:47.505] <L/获取更新信息> [Loader] 加载器 下载更新文件 状态改变：Loading
+[19:29:47.511] <L/下载 78> [Net] 开始清理下载缓存
+[19:29:47.511] <L/下载 78> [Net] 下载缓存已清理
+[19:29:47.548] <下载 78/82/83#> [Download] 2.12.7.3.50.patch：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.12.7.3 be51f8b75323affbcd0019bdc338e860.patch
+[19:29:47.773] <主线程> [System] DPI：144，系统版本：Microsoft Windows NT 10.0.26200.0，PCL 位置：D:\TRAE\Nether Star Launcher\PCL源代码\最新正式版\Plain Craft Launcher 2.exe
+[19:29:47.892] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：664ms，可优先使用官方源
+[19:29:47.893] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[19:29:49.055] <主线程> [Control] 按下图标按钮：BtnTitleClose
+[19:29:49.057] <主线程> [System] 收到关闭指令
+[19:29:49.283] <主线程> [System] 程序已退出，返回值：Success
